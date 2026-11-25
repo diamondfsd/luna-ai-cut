@@ -123,21 +123,6 @@ luna-ai-cut/
 
 MIT © [diamondfsd](https://github.com/diamondfsd)
 
-## 支持项目
-
-Luna AI Cut 目前由个人利用业余时间开发和维护。
-
-如果它为你节省了时间，欢迎自愿支持项目持续更新。
-
-赞助不会影响软件的正常使用，也不代表购买功能或技术服务。
-
-<p align="center">
-  <strong>微信赞赏</strong><br /><br />
-  <img src="./public/wechat-start-code.png" alt="Luna AI Cut 微信赞赏码" width="320" />
-</p>
-
-不方便赞助也没关系。提交 Bug、分享软件、参与测试、给项目点一个 Star，都是对项目很大的帮助。
-
 ---
 
 > 本项目为个人开源研究项目，属于非官方软件，与 DJI（大疆）、Insta360 及其关联公司不存在任何关联、授权、合作或隶属关系。DJI、大疆和 Insta360 均为其各自权利人的商标。
