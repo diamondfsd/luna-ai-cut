@@ -1,12 +1,11 @@
 import { useEffect, useState } from 'react'
 import type { ReactNode } from 'react'
-import { Code2, ExternalLink, FileText, GitFork, Heart, HelpCircle, Loader2, RefreshCw, Trash2, Zap, X as XIcon } from 'lucide-react'
+import { Code2, ExternalLink, FileText, GitFork, HelpCircle, Loader2, RefreshCw, Trash2, Zap, X as XIcon } from 'lucide-react'
 
 import type { HotUpdateCheckResult, UpdateInfo } from '../shared/types'
 import { Button, Dialog, IconButton } from '../ui'
 import { ReleaseNotesDialog } from './ReleaseNotesDialog'
 import douyinQrCode from '../../public/my-douyin-qr-code.jpg'
-import wechatSupportCode from '../../public/wechat-start-code.png'
 import './HelpDialog.css'
 
 interface HelpDialogProps {
@@ -108,7 +107,7 @@ export function HelpDialog({ children }: HelpDialogProps) {
           />
         )}
         title="帮助与反馈"
-        description="管理应用版本，获取使用帮助，或自愿支持项目持续更新。"
+        description="管理应用版本，获取使用帮助。"
         className="help-dialog-content"
       >
         <section className="help-version-section">
@@ -198,24 +197,12 @@ export function HelpDialog({ children }: HelpDialogProps) {
           </div>
         )}
 
-        <div className="help-community-grid">
-          <aside className="help-community-section help-douyin-section">
-            <span className="help-section-label">关注抖音</span>
-            <img src={douyinQrCode} alt="抖音二维码" className="help-qr-code" />
-            <p className="help-douyin-desc">获取使用技巧、问题反馈和更新动态</p>
-            <span className="help-douyin-id">抖音号：62542925</span>
-          </aside>
-
-          <section className="help-community-section help-support-section">
-            <span className="help-section-label">赞赏支持</span>
-            <img src={wechatSupportCode} alt="Luna AI Cut 微信赞赏码" className="help-qr-code help-support-code" />
-            <div className="help-support-copy">
-              <strong><Heart size={13} /> 支持 Luna AI Cut</strong>
-              <p>项目由个人利用业余时间开发和维护，欢迎自愿支持持续更新。</p>
-              <small>赞赏不影响软件正常使用，也不代表购买功能或技术服务。</small>
-            </div>
-          </section>
-        </div>
+        <aside className="help-douyin-section">
+          <span className="help-section-label">关注抖音</span>
+          <img src={douyinQrCode} alt="抖音二维码" className="help-qr-code" />
+          <p className="help-douyin-desc">获取使用技巧、问题反馈和更新动态</p>
+          <span className="help-douyin-id">抖音号：62542925</span>
+        </aside>
 
         <div className="help-footer-actions">
           <Button variant="secondary" size="compact" className="help-footer-btn" onClick={() => void window.luna.openPath('https://luna.diamondfsd.com/')}>

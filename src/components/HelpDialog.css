@@ -149,24 +149,15 @@
   color: var(--muted);
 }
 
-.help-community-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-top: 1px solid var(--hairline);
-}
-
-.help-community-section {
+.help-douyin-section {
   display: flex;
   min-width: 0;
   flex-direction: column;
   align-items: center;
   gap: 8px;
+  border-top: 1px solid var(--hairline);
   padding: 18px 20px;
   text-align: center;
-}
-
-.help-community-section + .help-community-section {
-  border-left: 1px solid var(--hairline);
 }
 
 .help-qr-code {
@@ -188,42 +179,6 @@
 .help-douyin-id {
   color: var(--muted);
   font-size: 11px;
-}
-
-.help-support-code {
-  border: 1px solid var(--hairline);
-  object-fit: contain;
-}
-
-.help-support-copy {
-  display: flex;
-  min-width: 0;
-  max-width: 280px;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-}
-
-.help-support-copy strong {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  color: var(--ink);
-  font-size: 13px;
-  font-weight: 600;
-}
-
-.help-support-copy p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.45;
-}
-
-.help-support-copy small {
-  color: var(--muted);
-  font-size: 10px;
-  line-height: 1.4;
 }
 
 .help-footer-actions {
@@ -249,15 +204,6 @@
     width: 100%;
     justify-content: flex-start;
     flex-wrap: wrap;
-  }
-
-  .help-community-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .help-community-section + .help-community-section {
-    border-top: 1px solid var(--hairline);
-    border-left: 0;
   }
 
   .help-version-row {
